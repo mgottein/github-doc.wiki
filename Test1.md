@@ -1,16 +1,16 @@
 ## Test1
-**MODIFIER** public
+**LINK** [Test]
 
-**LINK** ['Test']
+**MODIFIER** public
 
 ```java
 public interface Test1 {
 ```
 
 ### run
-**MODIFIER** public
+**LINK** [Test] [Test1]
 
-**LINK** ['Test', 'Test1']
+**MODIFIER** public
 
 **PARAM**	*str*, a string
 
@@ -23,17 +23,19 @@ public String run(String str);
 ```
 
 ### test
+**LINK** [Test]
+
 **MODIFIER** private
 
 **TYPE** *int*
-
-**LINK** ['Test']
 
 ```java
 private int test = 0;
 ```
 
 ### main
+**LINK** [Test]
+
 **MODIFIER** public, static
 
 **DESCRIPTION** The main method
@@ -43,8 +45,6 @@ This is a longer description [ Google ](http://www.google.com)
 
 
 More description [TEST_LINK](TEST_LINK)
-
-**LINK** ['Test']
 
 **PARAM**	*args*, Arguments for the program asdfasdf reareRRAREAREAR
 
