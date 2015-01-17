@@ -1,1 +1,1 @@
-Welcome to the github-doc wiki!
+A tool to auto-generate a project wiki based on project files and commits.
