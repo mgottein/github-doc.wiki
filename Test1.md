@@ -1,12 +1,3 @@
-## Test1
-**LINK** [[Test](Test)]
-
-**MODIFIER** public
-
-```java
-public interface Test1 
-```
-
 ### run
 **LINK** [[Test](Test)] [[Test1](Test1)]
 
@@ -15,7 +6,6 @@ public interface Test1
 **PARAM**	*str*, a string
 
 **RETURN**	another string
-
 
 
 ```java
@@ -50,15 +40,69 @@ More description [TEST_LINK](TEST_LINK)
 
 **PARAM**	*garbage*, this is garbabge
 
-	*InlineTag:*, Name link Object#equals(Object) JavadocLink: Object#equals(Object)/None Filled in? False
-
 	*asdf*, 
-
-	*InlineTag:*, Name link Object JavadocLink: Object#None/None Filled in? False
 
 
 
 ```java
 public static void main(String[] args) 
+```
+
+### field;
+**LINK** [[Test](Test)] [[Test2](Test2)]
+
+**MODIFIER** private
+
+**TYPE** *int*
+
+```java
+private int field
+```
+
+### test
+**LINK** [[Test](Test)] [[Test3](Test3)]
+
+**MODIFIER** public
+
+**DESCRIPTION** some method
+
+**PARAM**	*i*, an integer
+
+
+
+```java
+public void test(int i) 
+```
+
+### test
+**LINK** [[Test](Test)]
+
+**MODIFIER** public, static
+
+**DESCRIPTION** A test method
+
+**PARAM**	*something*, some arg
+
+**PARAM**	*otherParam*, another parameter
+
+**RETURN**	an integer
+
+
+```java
+public static <T extends Runnable, V super BufferedInputStream> int test(String[] something, T otherParam) 
+```
+
+### test2
+**LINK** [[Test](Test)]
+
+**DESCRIPTION** A second test method
+
+**PARAM**	*nothing*
+
+**RETURN**	TEST
+
+
+```java
+int test2(String nothing) 
 ```
 
