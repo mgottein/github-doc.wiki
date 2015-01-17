@@ -5,7 +5,7 @@
 public interface Test1 {
 ```
 
-Link Test
+**Link** ['Test']
 
 ### run
 **MODIFIER** public
@@ -20,7 +20,7 @@ Link Test
 public String run(String str);
 ```
 
-Link Test.Test1
+**Link** ['Test', 'Test1']
 
 ### test
 **MODIFIER** private
@@ -31,7 +31,7 @@ Link Test.Test1
 private int test = 0;
 ```
 
-Link Test
+**Link** ['Test']
 
 ### main
 **MODIFIER** public, static
@@ -60,5 +60,5 @@ More description [TEST_LINK](TEST_LINK)
 public static void main(String[] args) {
 ```
 
-Link Test
+**Link** ['Test']
 
