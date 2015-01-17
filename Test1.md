@@ -20,6 +20,8 @@ Link Test
 public String run(String str);
 ```
 
+Link Test.Test1
+
 ### test
 **MODIFIER** private
 
@@ -28,6 +30,8 @@ public String run(String str);
 ```java
 private int test = 0;
 ```
+
+Link Test
 
 ### main
 **MODIFIER** public, static
@@ -55,4 +59,6 @@ More description [TEST_LINK](TEST_LINK)
 ```java
 public static void main(String[] args) {
 ```
+
+Link Test
 
