@@ -4,7 +4,7 @@
 **MODIFIER** public
 
 ```java
-public interface Test1 {
+public interface Test1 
 ```
 
 ### run
@@ -19,7 +19,7 @@ public interface Test1 {
 
 
 ```java
-public String run(String str);
+public String run(String str)
 ```
 
 ### test
@@ -30,7 +30,7 @@ public String run(String str);
 **TYPE** *int*
 
 ```java
-private int test = 0;
+private int test = 0
 ```
 
 ### main
@@ -59,6 +59,6 @@ More description [TEST_LINK](TEST_LINK)
 
 
 ```java
-public static void main(String[] args) {
+public static void main(String[] args) 
 ```
 
