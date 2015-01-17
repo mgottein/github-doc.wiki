@@ -1,5 +1,5 @@
 ## Test1
-**LINK** [Test]
+**LINK** [[Test](Test)]
 
 **MODIFIER** public
 
@@ -8,7 +8,7 @@ public interface Test1 {
 ```
 
 ### run
-**LINK** [Test] [Test1]
+**LINK** [[Test](Test)] [[Test1](Test1)]
 
 **MODIFIER** public
 
@@ -23,7 +23,7 @@ public String run(String str);
 ```
 
 ### test
-**LINK** [Test]
+**LINK** [[Test](Test)]
 
 **MODIFIER** private
 
@@ -34,7 +34,7 @@ private int test = 0;
 ```
 
 ### main
-**LINK** [Test]
+**LINK** [[Test](Test)]
 
 **MODIFIER** public, static
 
