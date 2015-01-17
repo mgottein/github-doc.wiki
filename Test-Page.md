@@ -33,7 +33,7 @@ private int test = 0;
 **DESCRIPTION** The main method
 
 
-This is a longer description [ Google ](http:\\www.google.com)
+This is a longer description [ Google ](http://www.google.com)
 
 
 More description [TEST_LINK](TEST_LINK)
