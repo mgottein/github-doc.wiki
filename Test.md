@@ -1,8 +1,7 @@
 
-
 ##main
 ```java
-public static void main(String[] args) {
+public static void main(String[] args)
 ```
 The main method
  
@@ -17,7 +16,7 @@ More description
 * `garbage` - this is garbabge Object#equals(Object) asdf Object
 ##test
 ```java
-public static <T extends Runnable, V super BufferedInputStream> V test(String[] something, T otherParam) {
+public static <T extends Runnable, V super BufferedInputStream> V test(String[] something, T otherParam)
 ```
 A test method
 
@@ -30,7 +29,7 @@ A test method
 **returns** an integer
 ##test
 ```java
-public static int test(int i) {
+public static int test(int i)
 ```
 more testing
 
@@ -41,7 +40,7 @@ more testing
 * `IllegalStateException` when on the state
 ##test2
 ```java
-int test2(String nothing) {
+int test2(String nothing)
 ```
 A second test method
 
@@ -54,7 +53,6 @@ A second test method
 ##test
 `private int test = 0;`
 Test description of variable
-
 
 
 
