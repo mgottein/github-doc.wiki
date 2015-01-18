@@ -27,7 +27,7 @@ More description
 
 **params**
 
-* `args` - Arguments for the program asdfasdf [google](www.google.com) reareRRAREAREAR [#test(String[], T)](Test.md)
+* `args` - Arguments for the program asdfasdf [google](www.google.com) reareRRAREAREAR (Test)
 * `garbage` - this is garbabge Object#equals(Object) asdf Object
 
 ##test
@@ -63,9 +63,9 @@ A second test method
 
 **params**
 
-* `nothing` - Object#hashCode() nothing java.lang.Runnable#run() in [#test(String[], T)](Test.md) particular [#field](Test.md)
+* `nothing` - Object#hashCode() nothing java.lang.Runnable#run() in (Test) particular (Test)
 
-**returns** TEST [#test(int)](Test.md)
+**returns** TEST (Test)
 
 
 ---
@@ -108,4 +108,5 @@ some method
 **params**
 
 * `i` - an integer
+
 
