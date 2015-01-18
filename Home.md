@@ -1,7 +1,7 @@
 A tool to auto-generate a project wiki based on project files and commits.
 
 ----
-
+### Contents
 * [Test](Test) (Class)
  * [main](main) (Method)
  * [test2](test2) (Method)
@@ -14,3 +14,5 @@ A tool to auto-generate a project wiki based on project files and commits.
 * [Test2](Test2) (Class)
   * [field;](field;) (Field)
 * [OtherTest](OtherTest) (Class)
+
+----
