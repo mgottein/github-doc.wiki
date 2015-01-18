@@ -24,6 +24,7 @@ A test method
 
 * `something` - some arg
 * `otherParam` - another parameter
+
 **returns** an integer
 
 
@@ -47,6 +48,7 @@ A second test method
 **params**
 
 * `nothing` - Object#hashCode() nothing java.lang.Runnable#run() in [#test(String[], T)](Test.md) particular [#field](Test.md)
+
 **returns** TEST [#test(int)](Test.md)
 
 
@@ -59,7 +61,7 @@ Test description of variable
 
 
 ---
-###public interface Test1
+#public interface Test1
 an interface
 
 ###### Authored by Matthew
@@ -72,11 +74,12 @@ public String run(String str)
 **params**
 
 * `str` - a string
+
 **returns** another string
 
 
 ---
-### interface Test1
+# interface Test1
 
 ##run
 ```java
@@ -85,11 +88,12 @@ public String run(String str)
 **params**
 
 * `str` - a string
+
 **returns** another string
 
 
 ---
-### class Test2
+# class Test2
 
 ##field
 ```java
@@ -99,7 +103,7 @@ some field
 
 
 ---
-### class Test3
+# class Test3
 
 ##test
 ```java
