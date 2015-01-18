@@ -1,3 +1,11 @@
+###### Authored by Matthew
+
+Version 1.0
+
+
+**since** 2.0
+
+
 
 ##test
 ```java
@@ -61,7 +69,7 @@ A second test method
 
 
 ---
-#public interface Test1
+#interface Test1
 an interface
 
 ###### Authored by Matthew
@@ -79,21 +87,7 @@ public String run(String str)
 
 
 ---
-# interface Test1
-
-##run
-```java
-public String run(String str)
-```
-**params**
-
-* `str` - a string
-
-**returns** another string
-
-
----
-# class Test2
+#class Test2
 
 ##field
 ```java
@@ -103,7 +97,7 @@ some field
 
 
 ---
-# class Test3
+#class Test3
 
 ##test
 ```java
@@ -114,3 +108,4 @@ some method
 **params**
 
 * `i` - an integer
+
