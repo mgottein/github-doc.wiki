@@ -1,54 +1,24 @@
+## Test
+
+**LINK** [[Test](Test)]
+
 ```java
 class Test 
 ```
 
-**LINK** [[Test](Test)]
-
-**MODIFIER** public, static
-
-**DESCRIPTION** The main method
- 
-This is a longer description [ Google ](google.com)
- 
-More description [TEST_LINK](TEST_LINK)
-
-**params**
-* `args` - ['Arguments', 'for', 'the', 'program', 'asdfasdf', 'reareRRAREAREAR'][]
-* `garbage` - ['this', 'is', 'garbabge', ''][InlineTag: Name link Object#equals(Object) JavadocLink: Object#equals(Object)/None Filled in? False, ' asdf ', InlineTag: Name link Object JavadocLink: Object#None/None Filled in? False]
+<a href="#main%28String%5B%5D%29">main</a>
 
 
-```java
-public static void main(String[] args) 
-```
-
-**LINK** [[Test](Test)]
-
-**DESCRIPTION** A second test method
-
-**params**
-* `nothing` - [''][InlineTag: Name link Object#hashCode() JavadocLink: Object#hashCode()/None Filled in? False, ' nothing ', InlineTag: Name link java.lang.Runnable#run() JavadocLink: java.lang.Runnable#run()/None Filled in? False, ' in ', InlineTag: Name link class#method(int, long) JavadocLink: class#method(int, long)/None Filled in? False, ' particular ', InlineTag: Name link #field JavadocLink: #None/field Filled in? False]
-**returns** ['TEST']
+<a href="#test%28String%5B%5D%2C%20T%29">test</a>
 
 
-```java
-int test2(String nothing) 
-```
-
-**LINK** [[Test](Test)]
-
-**MODIFIER** public, static
-
-**DESCRIPTION** A test method
-
-**params**
-* `something` - ['some', 'arg'][]
-* `otherParam` - ['another', 'parameter'][]
-**returns** ['an integer']
+<a href="#test%28int%29">test</a>
 
 
-```java
-public static <T extends Runnable, V super BufferedInputStream> int test(String[] something, T otherParam) 
-```
+<a href="#test2%28String%29">test2</a>
+
+
+### test
 
 **LINK** [[Test](Test)]
 
@@ -59,4 +29,5 @@ public static <T extends Runnable, V super BufferedInputStream> int test(String[
 ```java
 private int test = 0
 ```
+
 
