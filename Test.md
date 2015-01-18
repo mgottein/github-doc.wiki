@@ -1,5 +1,4 @@
 
-
 ##main
 ```java
 public static void main(String[] args)
@@ -59,7 +58,8 @@ Test description of variable
 
 
 
-###Test1
+---
+###public interface Test1
 an interface
 
 ###### Authored by Matthew
@@ -75,7 +75,8 @@ public String run(String str);
 **returns** another string
 
 
-###Test1
+---
+### interface Test1
 
 ##run
 ```java
@@ -87,7 +88,8 @@ public String run(String str);
 **returns** another string
 
 
-###Test2
+---
+### class Test2
 
 ##field;
 ```java
@@ -96,7 +98,8 @@ private int field;
 some field
 
 
-###Test3
+---
+### class Test3
 
 ##test
 ```java
@@ -107,3 +110,4 @@ some method
 **params**
 
 * `i` - an integer
+
