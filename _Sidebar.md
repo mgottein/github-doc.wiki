@@ -1,6 +1,5 @@
-|--------------|------------------|
 | [Home](Home) | [ReadMe](README) |
-|--------------|------------------|
+
 * [Test](Test) (Class)
  * [main](main) (Method)
  * [test2](test2) (Method)
