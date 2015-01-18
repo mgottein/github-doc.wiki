@@ -1,6 +1,6 @@
 
 
-##void main(String[])
+##main
 ```java
 public static void main(String[] args)
 ```
@@ -15,7 +15,7 @@ More description
 * `args` - Arguments for the program asdfasdf [google](www.google.com) reareRRAREAREAR [#test(String[], T)](Test.md)
 * `garbage` - this is garbabge Object#equals(Object) asdf Object
 
-##V test(String[], T)
+##test
 ```java
 public static <T extends Runnable, V super BufferedInputStream> V test(String[] something, T otherParam)
 ```
@@ -28,7 +28,7 @@ A test method
 **returns** an integer
 
 
-##int test(int)
+##test
 ```java
 public static int test(int i)
 ```
@@ -39,7 +39,7 @@ more testing
 * `RuntimeException` if it feels like it
 * `IllegalStateException` when on the state
 
-##int test2(String)
+##test2
 ```java
 int test2(String nothing)
 ```
@@ -51,7 +51,7 @@ A second test method
 **returns** TEST [#test(int)](Test.md)
 
 
-##int test
+##test
 ```java
 private int test = 0;
 ```
@@ -59,13 +59,13 @@ Test description of variable
 
 
 
-###public interface Test1
+###Test1
 an interface
 
 ###### Authored by Matthew
 
 
-##String run(String)
+##run
 ```java
 public String run(String str);
 ```
@@ -75,9 +75,9 @@ public String run(String str);
 **returns** another string
 
 
-### interface Test1
+###Test1
 
-##String run(String)
+##run
 ```java
 public String run(String str);
 ```
@@ -87,18 +87,18 @@ public String run(String str);
 **returns** another string
 
 
-### class Test2
+###Test2
 
-##int field;
+##field;
 ```java
 private int field;
 ```
 some field
 
 
-### class Test3
+###Test3
 
-##void test(int)
+##test
 ```java
 public void test(int i)
 ```
