@@ -1,28 +1,6 @@
-## Test
-
 ```java
 class Test 
 ```
-
-### test
-
-**LINK** [[Test](Test)]
-
-**MODIFIER** public, static
-
-**DESCRIPTION** A test method
-
-**params**
-* `something` - ['some', 'arg'][]
-* `otherParam` - ['another', 'parameter'][]
-**returns** ['an integer']
-
-
-```java
-public static <T extends Runnable, V super BufferedInputStream> int test(String[] something, T otherParam) 
-```
-
-### main
 
 **LINK** [[Test](Test)]
 
@@ -43,8 +21,6 @@ More description [TEST_LINK](TEST_LINK)
 public static void main(String[] args) 
 ```
 
-### test2
-
 **LINK** [[Test](Test)]
 
 **DESCRIPTION** A second test method
@@ -58,7 +34,21 @@ public static void main(String[] args)
 int test2(String nothing) 
 ```
 
-### test
+**LINK** [[Test](Test)]
+
+**MODIFIER** public, static
+
+**DESCRIPTION** A test method
+
+**params**
+* `something` - ['some', 'arg'][]
+* `otherParam` - ['another', 'parameter'][]
+**returns** ['an integer']
+
+
+```java
+public static <T extends Runnable, V super BufferedInputStream> int test(String[] something, T otherParam) 
+```
 
 **LINK** [[Test](Test)]
 
@@ -69,3 +59,4 @@ int test2(String nothing)
 ```java
 private int test = 0
 ```
+
