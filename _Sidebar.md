@@ -1,4 +1,4 @@
-[Home](Home) | [ReadMe](README) | About
+[Home](Home) | [ReadMe](README.md) | About
 * [Test](Test) (Class)
  * [main](main) (Method)
  * [test2](test2) (Method)
