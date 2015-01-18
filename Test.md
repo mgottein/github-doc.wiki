@@ -1,7 +1,3 @@
-####Test
-`class Test {`
----
-
 ##main
 `public static void main(String[] args) {`
 The main method
@@ -79,3 +75,4 @@ some field
 some method
 **params**
 * `i` - an integer
+
