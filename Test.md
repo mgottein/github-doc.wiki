@@ -1,3 +1,19 @@
+###### Authored by Matthew
+
+Version 1.0
+
+
+**since** 2.0
+
+
+
+##test
+```java
+private int test
+```
+Test description of variable
+
+
 
 ##main
 ```java
@@ -11,7 +27,7 @@ More description
 
 **params**
 
-* `args` - Arguments for the program asdfasdf [google](www.google.com) reareRRAREAREAR [#test(String[], T)](Test.md)
+* `args` - Arguments for the program asdfasdf [google](www.google.com) reareRRAREAREAR [Test](Test)
 * `garbage` - this is garbabge Object#equals(Object) asdf Object
 
 ##test
@@ -47,21 +63,13 @@ A second test method
 
 **params**
 
-* `nothing` - Object#hashCode() nothing java.lang.Runnable#run() in [#test(String[], T)](Test.md) particular [#field](Test.md)
+* `nothing` - Object#hashCode() nothing java.lang.Runnable#run() in [Test](Test) particular [Test](Test)
 
-**returns** TEST [#test(int)](Test.md)
-
-
-##test
-```java
-private int test
-```
-Test description of variable
-
+**returns** TEST [Test](Test)
 
 
 ---
-#public interface Test1
+#interface Test1
 an interface
 
 ###### Authored by Matthew
@@ -79,21 +87,7 @@ public String run(String str)
 
 
 ---
-# interface Test1
-
-##run
-```java
-public String run(String str)
-```
-**params**
-
-* `str` - a string
-
-**returns** another string
-
-
----
-# class Test2
+#class Test2
 
 ##field
 ```java
@@ -103,7 +97,7 @@ some field
 
 
 ---
-# class Test3
+#class Test3
 
 ##test
 ```java
@@ -114,3 +108,4 @@ some method
 **params**
 
 * `i` - an integer
+
