@@ -1,3 +1,7 @@
+```java
+class Test
+```
+
 
 ##main
 ```java
@@ -50,5 +54,73 @@ A second test method
 **returns** TEST [#test(int)](Test.md)
 
 
+##test
+```java
+private int test = 0;
+```
+Test description of variable
+
+
+
+###Test1
+```java
+public interface Test1
+```
+an interface
+
+###### Authored by Matthew
+
+
+##run
+```java
+public String run(String str);
+```
+**params**
+
+* `str` - a string
+**returns** another string
+
+
+###Test1
+```java
+interface Test1
+```
+
+##run
+```java
+public String run(String str);
+```
+**params**
+
+* `str` - a string
+**returns** another string
+
+
+###Test2
+```java
+class Test2
+```
+
+##field;
+```java
+private int field;
+```
+some field
+
+
+###Test3
+```java
+class Test3
+```
+
+##test
+```java
+public void test(int i)
+```
+some method
+
+**params**
+
+* `i` - an integer
 
 
