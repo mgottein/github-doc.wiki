@@ -52,7 +52,7 @@ A second test method
 
 ##test
 ```java
-private int test = 0;
+private int test
 ```
 Test description of variable
 
@@ -67,7 +67,7 @@ an interface
 
 ##run
 ```java
-public String run(String str);
+public String run(String str)
 ```
 **params**
 
@@ -80,7 +80,7 @@ public String run(String str);
 
 ##run
 ```java
-public String run(String str);
+public String run(String str)
 ```
 **params**
 
@@ -91,9 +91,9 @@ public String run(String str);
 ---
 ### class Test2
 
-##field;
+##field
 ```java
-private int field;
+private int field
 ```
 some field
 
@@ -110,4 +110,3 @@ some method
 **params**
 
 * `i` - an integer
-
